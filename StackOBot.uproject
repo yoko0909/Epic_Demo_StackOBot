@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.5",
+	"EngineAssociation": "5.8",
 	"Category": "Samples",
 	"Description": "",
 	"Plugins": [
@@ -62,10 +62,6 @@
 			"SupportedTargetPlatforms": [
 				"Android"
 			]
-		},
-		{
-			"Name": "AndroidPermission",
-			"Enabled": false
 		},
 		{
 			"Name": "GooglePAD",
@@ -135,6 +131,30 @@
 				"Mac",
 				"Linux"
 			]
+		},
+		{
+			"Name": "GameplayStateTree",
+			"Enabled": true
+		},
+		{
+			"Name": "PCG",
+			"Enabled": true
+		},
+		{
+			"Name": "PCGGeometryScriptInterop",
+			"Enabled": true
+		},
+		{
+			"Name": "NiagaraFluids",
+			"Enabled": true
+		},
+		{
+			"Name": "AudioModulation",
+			"Enabled": true
+		},
+		{
+			"Name": "RoomGenerator",
+			"Enabled": false
 		}
 	],
 	"EpicSampleNameHash": "255728979"
